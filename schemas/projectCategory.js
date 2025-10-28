@@ -1,0 +1,40 @@
+export default {
+  name: "projectCategory",
+  title: "projectCategory",
+  type: "object",
+  fields: [
+    {
+      name: "category",
+      title: "Category",
+      type: "string",
+      description: "Select a category",
+      options: {
+        list: [
+          "Design",
+          "Digital Design",
+          "Design Concepts",
+          "UX/UI Design",
+          "UI Design",
+          "UX Design",
+          "Motion Design",
+          "Graphic Design",
+          "Logo Design",
+          "Pitch Work",
+          "Personal Work",
+          "Art Direction",
+          "Creative Direction",
+          "Web Development",
+          "Javascript",
+          "Vue.js",
+          "Nuxt",
+          "Jamstack",
+          "HTML5",
+          "HTML5 Banners",
+        ],
+      },
+    },
+  ],
+  // preview: {
+  //   select: { title: "name" },
+  // },
+};
